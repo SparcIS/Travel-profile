@@ -1,0 +1,13 @@
+.profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 36px 0 0 0;
+}
+
+@media screen and (max-width: 879px) {
+  .profile {
+    flex-direction: column;
+    padding: 38px 0 0 0;
+  }
+}

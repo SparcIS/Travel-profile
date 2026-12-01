@@ -1,0 +1,10 @@
+.profile__space {
+  display: flex;
+  align-items: center;
+}
+
+@media screen and (max-width: 387px) {
+  .profile__space {
+    flex-direction: column;
+  }
+}

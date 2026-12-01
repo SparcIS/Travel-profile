@@ -1,0 +1,22 @@
+.profile__add-button {
+  background-image: url(../../../images/icons/add-button.svg);
+  cursor: pointer;
+  width: 150px;
+  height: 50px;
+  background-color: transparent;
+  transition: opacity .3s;
+  padding: 0;
+  border: 0;
+}
+
+.profile__add-button:hover {
+  opacity: .6;
+}
+
+@media screen and (max-width: 879px) {
+  .profile__add-button {
+    background-image: url(../../../images/icons/big-add-button.svg);
+    width: 282px;
+    margin: 36px 0 0 0;
+  }
+}
